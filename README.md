@@ -45,19 +45,10 @@ Leveling up with structured Java-based game development:
    - Reporting results clearly and effectively  
    *(I learned at university R, in combination with ArcGIS for data analysis, and SPSS for statistical analytics)*
 
-4. 🐍 **Python for Music**  
-   Exploring music creation and audio programming using Python-based environments like TunePad and EarSketch:  
-   - Beat making and rhythm sequencing  
-   - Melody generation with lists and loops  
-   - Chord progressions and harmonies  
-   - Song composition with code  
-   - Using Python for creative audio effects and signal processing
-
 ---
 
 ### 💪 **My Interests**  
 - 🔧 IT support and troubleshooting 
 - ☕ Pixel art and game development with Java
 - 📊 Data analysis and visualization with R
-- 🐍 Audio and creative coding with Python 
 - 🌐 Learning on **Twitch** and building connections with other curious creators
