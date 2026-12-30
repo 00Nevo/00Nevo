@@ -1,54 +1,41 @@
-👋 **About Me**  
-I'm developing beginner-friendly, practical skills in IT technical support, data analytics with R and pixel art & 2 D game development with Java.  
+👋 **About Me**
+
+I'm developing beginner-friendly, practical skills in data analytics with R and programming with JavaScript (JS).
+
 I share my projects live on Twitch — not just to share my progress, mistakes, and projects online, but also to connect with others who enjoy building things and exploring creative ideas together.
 
 ---
 
-1. 🔧 **IT Support Fundamentals**  
-   Building a foundation in IT support:  
-   - Operating systems and basic commands  
-   - Hardware setup and troubleshooting  
-   - Basic networking and security  
-   - User support and issue resolution
+1. 📊 **R + Excel for Data Analytics**
 
-2. ☕ **Java**
-🎨 **Pixel art & Interactive Art**   
-   Learning Java through Processing with a visual, art-focused approach:
-   - Drawing shapes, pixel art, and color composition  
-   - Building interactive sketches with animation and user input  
-   - Creating holiday cards, abstract clocks, and generative art  
-   - Making maze games, paint apps, and photo collages  
-   - Audio-reactive visuals and custom weather dashboards  
-   - Connecting Processing to Arduino and sensors  
+   Using R and Excel together to explore and analyze structured data.
 
---- 
+   Topics include:
+   - Organizing and cleaning datasets
+   - Statistical testing (e.g. t-tests, correlation, regression)
+   - Data visualization
+   - Reporting results clearly and effectively
 
-🎮 2D Games & Game Systems** 
-   Leveling up with structured Java-based game development:
-   - Programming logic: variables, loops, arrays, functions, OOP  
-   - Real-time movement, collisions, and frame-based animation  
-   - Sprite systems, tiling, scrolling, and enemy AI  
-   - Pixel-perfect collision detection and curve-based motion  
-   - Sound integration, data handling, and advanced game controls  
-   - Building reusable systems for game engines in Processing
-
- ...with the goal of using Java to create **Minecraft mods** in the future 🧱🎮
-
----
-
-3. 📊 **R + Excel for Data Analytics**  
-   Using R and Excel together to explore and analyze structured data.  
-   Topics include:  
-   - Organizing and cleaning datasets  
-   - Statistical testing (e.g. t-tests, correlation, regression)  
-   - Data visualization  
-   - Reporting results clearly and effectively  
    *(I learned at university R, in combination with ArcGIS for data analysis, and SPSS for statistical analytics)*
 
 ---
 
-### 💪 **My Interests**  
-   - 🔧 IT support and troubleshooting 
-   - ☕ Pixel art and game development with Java
-   - 📊 Data analysis and visualization with R
-   - 🌐 Learning on **Twitch** and building connections with other curious creators
+2. 🎨 **JavaScript (JS) – Programming & Interactive Development**
+
+   Learning JavaScript through a practical, project-oriented approach:
+   - Programming fundamentals: variables, loops, arrays, functions, and objects
+   - Working with data and structured information
+   - Building interactive web elements and applications
+   - DOM manipulation and user interaction
+   - Working with JSON and APIs
+   - Creating dynamic content and visualizations
+   - Debugging and problem-solving
+   - Exploring asynchronous programming
+
+---
+
+### 💪 **My Interests**
+
+- 📊 Data analysis and visualization with R
+- 🎨 JavaScript programming and interactive development
+- 🌐 Learning on **Twitch** and building connections with other curious creators
