@@ -37,5 +37,5 @@ I share my projects live on Twitch — not just to share my progress, mistakes, 
 ### 💪 **My Interests**
 
 - 📊 Data analysis and visualization with R
-- 🎨 JavaScript programming and interactive development
+- 🎨 HTML and XHTML fundamentals and web development
 - 🌐 Learning on **Twitch** and building connections with other curious creators
