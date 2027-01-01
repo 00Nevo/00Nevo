@@ -20,18 +20,18 @@ I share my projects live on Twitch — not just to share my progress, mistakes, 
 
 ---
 
-2. 🎨 **JavaScript (JS) – Programming & Interactive Development**
+2. 🎨 **HTML & XHTML – Web Development Fundamentals**
 
-   Learning JavaScript through a practical, project-oriented approach:
-   - Programming fundamentals: variables, loops, arrays, functions, and objects
-   - Working with data and structured information
-   - Building interactive web elements and applications
-   - DOM manipulation and user interaction
-   - Working with JSON and APIs
-   - Creating dynamic content and visualizations
-   - Debugging and problem-solving
-   - Exploring asynchronous programming
-
+   Studying HTML and XHTML:
+   - Understanding the Internet and the World Wide Web
+   - Learning about clients, servers and browsers
+   - Understanding how information flows across the Web
+   - Exploring HTML and XHTML concepts and differences
+   - Learning about versions, semantics and web standards
+   - Understanding deprecated features and nonstandard extensions
+   - Exploring W3C and IETF standards organizations
+   - Familiarizing myself with web development tools and browsers
+     
 ---
 
 ### 💪 **My Interests**
