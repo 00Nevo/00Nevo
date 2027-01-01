@@ -1,6 +1,6 @@
 👋 **About Me**
 
-I'm developing beginner-friendly, practical skills in data analytics with R and programming with JavaScript (JS).
+I'm developing beginner-friendly, practical skills in data analytics with R and web development with HTML and XHTML.
 
 I share my projects live on Twitch — not just to share my progress, mistakes, and projects online, but also to connect with others who enjoy building things and exploring creative ideas together.
 
